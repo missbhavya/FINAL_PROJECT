@@ -1,0 +1,127 @@
+[
+    {
+        "user_id": 2,
+        "genre": "animation",
+        "weight": 53
+    },
+    {
+        "user_id": 2,
+        "genre": "fantasy",
+        "weight": 24
+    },
+    {
+        "user_id": 2,
+        "genre": "comedy",
+        "weight": 38
+    },
+    {
+        "user_id": 5,
+        "genre": "action",
+        "weight": 5
+    },
+    {
+        "user_id": 5,
+        "genre": "comedy",
+        "weight": 2
+    },
+    {
+        "user_id": 5,
+        "genre": "animation",
+        "weight": 6
+    },
+    {
+        "user_id": 5,
+        "genre": "fantasy",
+        "weight": 4
+    },
+    {
+        "user_id": 5,
+        "genre": "drama",
+        "weight": 2
+    },
+    {
+        "user_id": 5,
+        "genre": "documentary",
+        "weight": 1
+    },
+    {
+        "user_id": 5,
+        "genre": "nature",
+        "weight": 1
+    },
+    {
+        "user_id": 5,
+        "genre": "sci-fi",
+        "weight": 3
+    },
+    {
+        "user_id": 5,
+        "genre": "thriller",
+        "weight": 1
+    },
+    {
+        "user_id": 2,
+        "genre": "sci-fi",
+        "weight": 20
+    },
+    {
+        "user_id": 2,
+        "genre": "action",
+        "weight": 36
+    },
+    {
+        "user_id": 2,
+        "genre": "drama",
+        "weight": 17
+    },
+    {
+        "user_id": 2,
+        "genre": "documentary",
+        "weight": 1
+    },
+    {
+        "user_id": 2,
+        "genre": "nature",
+        "weight": 1
+    },
+    {
+        "user_id": 2,
+        "genre": "family",
+        "weight": 14
+    },
+    {
+        "user_id": 6,
+        "genre": "comedy",
+        "weight": 1
+    },
+    {
+        "user_id": 6,
+        "genre": "animation",
+        "weight": 2
+    },
+    {
+        "user_id": 6,
+        "genre": "action",
+        "weight": 1
+    },
+    {
+        "user_id": 6,
+        "genre": "fantasy",
+        "weight": 1
+    },
+    {
+        "user_id": 2,
+        "genre": "adventure",
+        "weight": 7
+    },
+    {
+        "user_id": 2,
+        "genre": "thriller",
+        "weight": 13
+    },
+    {
+        "user_id": 2,
+        "genre": "mystery",
+        "weight": 11
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "username": "bhavya003",
+        "email": "bhavya003@gmail.com",
+        "password": "scrypt:32768:8:1$QEXzRK6h3T7TWJdr$6a62b4fbbc04c4580f5864e5065091d1cb1e6a70ee94eff1eb131718d47784c03f4005211ffaf8ff332a2035303ce9ec4ca35b0ba486ab7cf297e21cbb2b1769",
+        "avatar_color": "#00d47e"
+    },
+    {
+        "id": 2,
+        "username": "lee",
+        "email": "leofriendly21@gmail.com",
+        "password": "scrypt:32768:8:1$bShZ3AGPWCLUuouW$cd6136d475c452f0ee20b5f1556d60b0a403a7668ae32302e1ecfbb70ea92fb4926b4578fa7dd110cefe395bf7149ad3777824dc41e37e4b36f388c99a97e4f4",
+        "avatar_color": "#8b5cf6",
+        "subscription": "Premium",
+        "subscription_started_at": "2026-05-16T08:28:41.707673"
+    },
+    {
+        "id": 3,
+        "username": "nbsx,jc",
+        "email": "ev@gmail.com",
+        "password": "scrypt:32768:8:1$3HZfoEBUfptazbaP$108729384b809464755cf455623e71433551fdf0190c588f62d2fac8bc708a3040693693dcd87dc933bfacb6e921a8e73e1b15e5275f3ff37c8d7ff5fbcba2a2",
+        "avatar_color": "#8b5cf6"
+    },
+    {
+        "id": 4,
+        "username": "ghv",
+        "email": "piyush.bharadwaj115@gmail.com",
+        "password": "scrypt:32768:8:1$BLIUD18a6fYMr4CG$7a06a43eeef4c243f1fb51beda481ef8490a53cd026858bf5e4b364453a96f7ed15e75e4a44aeed5cd7cbc7d2ca99574e2d106aa1d3ec7080e07057103469265",
+        "avatar_color": "#8b5cf6"
+    },
+    {
+        "id": 5,
+        "username": "leo",
+        "email": "wdbnekwh@gmail.com",
+        "password": "scrypt:32768:8:1$HbVY4SYxhKmIFWxr$913febfacbe7aaf32091cb612b22200ef5e0f78a964a3e1a97719a5be2d7873c89407dcbecfe1910b3dda33beea3071fd073cf3b9982ce98265751bf275876f0",
+        "avatar_color": "#8b5cf6"
+    },
+    {
+        "id": 6,
+        "username": "nandu",
+        "email": "nandu@gmail.com",
+        "password": "scrypt:32768:8:1$fw2Ol8sgAtcsgmfb$9217c82d808a971f5f86179ef16b75d265479872a5a9733fd7e6d12054d2ca62f32bdd2002b6071e104c2e8757751596d23b4aaa56086d1a7eb6f881ad2b8a22",
+        "avatar_color": "#3b82f6"
+    }
+]

@@ -1,0 +1,156 @@
+[
+    {
+        "user_id": 2,
+        "movie_id": 1,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T14:41:52.281063"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 8,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T08:38:02.606911"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 9,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-06-11T14:02:51.436141"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 5,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T13:04:42.291467"
+    },
+    {
+        "user_id": 5,
+        "movie_id": 6,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-03-31T12:28:15.539363"
+    },
+    {
+        "user_id": 5,
+        "movie_id": 9,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-03-31T12:28:26.775296"
+    },
+    {
+        "user_id": 5,
+        "movie_id": 8,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-03-31T12:29:35.297820"
+    },
+    {
+        "user_id": 5,
+        "movie_id": 7,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-03-31T12:28:42.278083"
+    },
+    {
+        "user_id": 5,
+        "movie_id": 11,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-03-31T12:28:51.581483"
+    },
+    {
+        "user_id": 5,
+        "movie_id": 10,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-03-31T12:28:57.253640"
+    },
+    {
+        "user_id": 5,
+        "movie_id": 4,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-03-31T12:29:03.361517"
+    },
+    {
+        "user_id": 5,
+        "movie_id": 2,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-03-31T12:29:18.551869"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 2,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T14:35:39.403164"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 7,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-04-09T01:14:22.880572"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 11,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-04-09T01:14:29.618546"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 6,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T14:40:49.910951"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 4,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T12:49:40.477342"
+    },
+    {
+        "user_id": 6,
+        "movie_id": 9,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-04-15T12:31:04.358578"
+    },
+    {
+        "user_id": 6,
+        "movie_id": 8,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-04-15T12:32:56.538272"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 3,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T14:36:46.548457"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 12,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T14:41:01.572711"
+    },
+    {
+        "user_id": 2,
+        "movie_id": 10,
+        "progress": 0,
+        "completed": false,
+        "watched_at": "2026-05-16T14:35:58.525152"
+    }
+]

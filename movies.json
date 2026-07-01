@@ -1,0 +1,179 @@
+[
+    {
+        "id": 1,
+        "title": "Spider Verse",
+        "description": "Animated multiverse superhero adventure.",
+        "video_url": "https://www.youtube.com/embed/LXCaGFnbHfY",
+        "image": "/static/image/spiderverse.jpeg",
+        "backdrop": "/static/image/spiderverse.jpeg",
+        "rating": 8.5,
+        "year": 2023,
+        "duration": "2m",
+        "genres": [
+            "animation",
+            "action"
+        ],
+        "director": "Soni"
+    },
+    {
+        "id": 2,
+        "title": "Inside Out",
+        "description": "A young girls emotions guide her through life-changing experiences.",
+        "video_url": "https://www.youtube.com/embed/6_AVROEGlfE",
+        "image": "/static/image/insideout.jpeg",
+        "backdrop": "/static/image/insideout.jpeg",
+        "rating": 8.2,
+        "year": 2015,
+        "duration": "2m Trailer",
+        "genres": ["animation", "family", "comedy"],
+        "director": "Pete Docter"
+    },
+    {
+        "id": 3,
+        "title": "Wednesday",
+        "description": "Wednesday Addams investigates supernatural mysteries at Nevermore Academy.",
+        "video_url": "https://www.youtube.com/embed/Di310WS8zLk",
+        "image": "/static/image/wednesday.jpeg",
+        "backdrop": "/static/image/wednesday.jpeg",
+        "rating": 8.1,
+        "year": 2022,
+        "duration": "2m Trailer",
+        "genres": ["mystery", "comedy", "fantasy"],
+        "director": "Tim Burton"
+    },
+    {
+        "id": 4,
+        "title": "Interstellar",
+        "description": "A team of explorers travel through a wormhole in space to save humanity.",
+        "video_url": "https://www.youtube.com/embed/zSWdZVtXT7E",
+        "image": "/static/image/Interstellar.jpeg",
+        "backdrop": "/static/image/Interstellar.jpeg",
+        "rating": 8.9,
+        "year": 2014,
+        "duration": "2m Trailer",
+        "genres": ["sci-fi", "drama", "adventure"],
+        "director": "Christopher Nolan"
+    },
+    {
+        "id": 5,
+        "title": "Avengers: Endgame",
+        "description": "The Avengers reunite to reverse the destruction caused by Thanos.",
+        "video_url": "https://www.youtube.com/embed/LPhqL4DqzBg",
+        "image": "/static/image/Avengers_Endgame.jpeg",
+        "backdrop": "/static/image/Avengers_Endgame.jpeg",
+        "rating": 8.4,
+        "year": 2019,
+        "duration": "2m Trailer",
+        "genres": ["action", "sci-fi", "adventure"],
+        "director": "Russo Brothers"
+    },
+    {
+        "id": 6,
+        "title": "Stranger Things",
+        "description": "A group of kids uncover supernatural mysteries in their small town.",
+        "video_url": "https://www.youtube.com/embed/8ut8l5UMeFg",
+        "image": "/static/image/stranger_things.jpeg",
+        "backdrop": "/static/image/stranger_things.jpeg",
+        "rating": 8.7,
+        "year": 2016,
+        "duration": "2m Trailer",
+        "genres": ["sci-fi", "thriller", "drama"],
+        "director": "Duffer Brothers"
+    },
+    {      
+        "id": 7,
+        "title": "Spring",
+        "description": "A shepherd girl and her dog face ancient spirits in a mysterious cave.",
+        "video_url": "https://www.youtube.com/embed/Bk_D3Oab75E",
+        "image": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=400&h=600&fit=crop",
+        "backdrop": "/static/image/strangerthings.jpeg",
+        "rating": 8.7,
+        "year": 2016,
+        "duration": "2m Trailer",
+        "genres": ["sci-fi", "thriller", "drama"],
+        "director": "Duffer Brothers"
+    },
+    {
+        "id": 8,
+        "title": "Hero",
+        "description": "A young hero embarks on an epic journey to save their kingdom.",
+        "video_url": "https://www.youtube.com/embed/LPhqL4DqzBg",
+        "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop",
+        "backdrop": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1200&h=600&fit=crop",
+        "rating": 8.1,
+        "year": 2018,
+        "duration": "6m",
+        "genres": [
+            "action",
+            "animation",
+            "fantasy"
+        ],
+        "director": "Hjalti Hjalmarsson"
+    },
+    {
+        "id": 9,
+        "title": "Glass Half",
+        "description": "A story about optimism and pessimism through two different perspectives.",
+        "video_url": "https://www.youtube.com/embed/LPhqL4DqzBg",
+        "image": "https://images.unsplash.com/photo-1635805737707-575885ab0820?w=400&h=600&fit=crop",
+        "backdrop": "https://images.unsplash.com/photo-1608889476561-6242cfdbf622?w=1200&h=600&fit=crop",
+        "rating": 7.8,
+        "year": 2015,
+        "duration": "5m",
+        "genres": [
+            "comedy",
+            "animation"
+        ],
+        "director": "Simon Wittber"
+    },
+    {
+        "id": 10,
+        "title": "Neon Horizon",
+        "description": "A hacker in a cyberpunk city discovers a conspiracy threatening humanity.",
+        "video_url": "https://www.youtube.com/embed/zSWdZVtXT7E",
+        "image": "https://images.unsplash.com/photo-1563089145-599997674d42?w=400&h=600&fit=crop",
+        "backdrop": "https://images.unsplash.com/photo-1515634928627-2a4e0dae3ddf?w=1200&h=600&fit=crop",
+        "rating": 8.3,
+        "year": 2023,
+        "duration": "45m",
+        "genres": [
+            "sci-fi",
+            "action",
+            "thriller"
+        ],
+        "director": "Maya Chen"
+    },
+    {
+        "id": 11,
+        "title": "The Last Forest",
+        "description": "A documentary exploring the last remaining ancient forests and their hidden ecosystems.",
+        "video_url": "hhttps://www.youtube.com/embed/Di310WS8zLk",
+        "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=400&h=600&fit=crop",
+        "backdrop": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&h=600&fit=crop",
+        "rating": 9.1,
+        "year": 2022,
+        "duration": "1h 32m",
+        "genres": [
+            "documentary",
+            "nature"
+        ],
+        "director": "Erik Johansson"
+    },
+    {
+        "id": 12,
+        "title": "Midnight Runner",
+        "description": "A former racer returns to the underground circuit to save his family.",
+        "video_url": "https://www.youtube.com/embed/zSWdZVtXT7E",
+        "image": "/static/image/insideout.jpeg",
+        "backdrop": "/static/image/insideout.jpeg",
+        "rating": 7.6,
+        "year": 2021,
+        "duration": "1h 58m",
+        "genres": [
+            "action",
+            "thriller",
+            "drama"
+        ],
+        "director": "Marcus Webb"
+    }
+]
